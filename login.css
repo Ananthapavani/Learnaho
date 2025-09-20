@@ -1,0 +1,290 @@
+*{
+  margin:0;
+  padding:0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f8fa;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.LearnohaSignin{
+  width:100%;
+  height: 100svh;
+  display: flex;
+  justify-content: center;
+  margin-top: 5rem;
+}
+
+.card{
+  width:1000px;
+  height:80svh;
+  box-shadow: 0px 0px 10px 3px gray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.pic{
+  width:600px;
+  height:80svh;
+  background-image: url('./static/manholdingbook.png');
+}
+
+.container {
+  width:400px;
+  height:80svh;
+  background: white;
+  border: 1px solid #d0d7de;
+  padding:0 2rem 0 2rem;
+}
+
+.logo {
+  width: 48px;
+  margin-left:30%;
+}
+
+.image{
+  width:100px;
+  height: auto;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+  color: #24292f;
+}
+
+h4{
+  margin:-1rem 0 0 0;
+}
+
+.login-form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0 0.25rem;
+  font-weight: bold;
+  color: #24292f;
+}
+
+input {
+  width: 96%;
+  padding: 0.5rem;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.password-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot {
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: #0969da;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+.signin{
+    width:100%;
+    background-color: #3d5e89;
+    height:40px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signin-btn {
+  height: 100%;
+  width: 100%;
+  padding: 0.6rem;
+  background-image: linear-gradient(to right, #5798FF 40%,#387ae4);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signin-btn:hover {
+  background-image: linear-gradient(to right, #4a82dc 40%,#2f64bb);
+}
+
+.divider {
+  text-align: center;
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.divider span {
+  background-color: white;
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1;
+  color: #57606a;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  height: 1px;
+  background-color: #d0d7de;
+  left: 0;
+  z-index: 0;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d0d7de;
+  background-color: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.google-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.google-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.footer {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+footer{
+  width:100%;
+  height:50px;
+  background-color: #282a2a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin:0 0 0 0;
+}
+
+
+
+@media (max-width: 500px) {
+  .quote, .sp {
+    font-size: 28px;
+  }
+
+  .getstarted, .login {
+    width: 100px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .ben {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .card {
+    height: auto;
+    padding: 1rem;
+  }
+
+  .b {
+    font-size: 28px;
+    text-align: center;
+    margin: 2rem 0;
+  }
+
+  .c {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+    gap: 1rem;
+  }
+
+  .seg {
+    width: 100%;
+    height: auto;
+    gap: 1rem;
+  }
+
+  footer {
+    height: auto;
+    padding: 1.5rem 0;
+  }
+
+  .des {
+    flex-direction: column;
+    height: auto;
+    padding-bottom: 1.5rem;
+  }
+
+  .sec {
+    width: 100%;
+    padding: 0.8rem 0;
+  }
+
+  .logo1 {
+    width: 140px;
+    height: 70px;
+  }
+
+  .logocont {
+    font-size: 13px;
+    margin-top: 0.4rem;
+  }
+
+  .footerhead {
+    font-size: 17px;
+    margin-top: 0.8rem;
+  }
+
+  .footercont {
+    width: auto;
+    align-items: center;
+  }
+
+  .fcont {
+    font-size: 13px;
+    margin-bottom: 0.4rem;
+  }
+
+  .icons {
+    margin-top: 0.8rem;
+  }
+
+}
